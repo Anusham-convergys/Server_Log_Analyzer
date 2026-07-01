@@ -1,0 +1,7 @@
+Our cloud servers generate a log file every day.
+
+We need a Python script that automatically analyzes the log file and creates a summary report.
+
+Currently, engineers manually read the file, which is slow.
+
+Your task is to automate it.

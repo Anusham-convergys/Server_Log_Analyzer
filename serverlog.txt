@@ -1,0 +1,10 @@
+INFO Server Started
+INFO User Login
+ERROR Database Connection Failed
+WARNING CPU Usage High
+INFO Backup Started
+ERROR Memory Full
+WARNING Disk Space Low
+INFO Backup Completed
+ERROR API Timeout
+INFO User Logout
